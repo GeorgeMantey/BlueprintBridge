@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Task Envelope",
+  "type": "object",
+  "required": ["task_id","tenant_id","actor_id","objective","authority","scope","state","created_at"],
+  "properties": {
+    "task_id":{"type":"string"},
+    "tenant_id":{"type":"string"},
+    "actor_id":{"type":"string"},
+    "agent_id":{"type":["string","null"]},
+    "objective":{"type":"string"},
+    "scope":{"type":"object","required":["resources","operations"],"properties":{"resources":{"type":"array","items":{"type":"string"}},"operations":{"type":"array","items":{"type":"string"}}}},
+    "authority":{"enum":["A0","A1","A2","A3","A4","A5"]},
+    "budget":{"type":"object","properties":{"max_cost":{"type":"number","minimum":0},"currency":{"type":"string"},"max_duration_seconds":{"type":"integer","minimum":1}}},
+    "approval_ref":{"type":["string","null"]},
+    "state":{"enum":["draft","planned","awaiting_approval","queued","running","blocked","retrying","verifying","completed","failed","cancelled"]},
+    "idempotency_key":{"type":"string"},
+    "trace_id":{"type":"string"},
+    "created_at":{"type":"string","format":"date-time"}
+  },
+  "additionalProperties": false
+}
