@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RISIE Improvement Proposal",
+  "type": "object",
+  "required": ["improvement_id","target","baseline","hypothesis","candidate","metrics","risk","status"],
+  "properties": {
+    "improvement_id": {"type":"string"},
+    "target": {"type":"object","required":["subsystem","version"],"properties":{"subsystem":{"type":"string"},"version":{"type":"string"}}},
+    "baseline": {"type":"object"},
+    "hypothesis": {"type":"string"},
+    "candidate": {"type":"object"},
+    "benchmark_ref": {"type":["string","null"]},
+    "metrics": {"type":"array","items":{"type":"object","required":["name","direction"],"properties":{"name":{"type":"string"},"direction":{"enum":["higher","lower","target-range"]},"baseline_value":{},"candidate_value":{},"unit":{"type":"string"}}}},
+    "guardrails": {"type":"array","items":{"type":"string"}},
+    "risk": {"enum":["low","medium","high","critical"]},
+    "evidence": {"type":"array","items":{"type":"object"}},
+    "verifier_status": {"enum":["not-run","pass","fail","inconclusive"]},
+    "approval_ref": {"type":["string","null"]},
+    "status": {"enum":["proposed","triaged","designed","sandboxed","evaluating","verified","awaiting_approval","approved","staged","deployed","monitored","rolled_back","rejected","archived"]}
+  },
+  "additionalProperties": false
+}
