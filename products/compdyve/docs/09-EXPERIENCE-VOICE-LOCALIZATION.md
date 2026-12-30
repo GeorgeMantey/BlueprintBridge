@@ -20,3 +20,15 @@ Design for low literacy, hearing/visual/motor differences, intermittent connecti
 
 ## User research
 Observe real workflows in Ghana and UAE pilots. Do not assume units, business roles, literacy, device access or customer practices. Research Nigerian and US users separately before launch.
+
+## Personal Agent Identity and Relationship Layer
+During onboarding, each user can choose the name by which they address their personal agent. This is a core personalization setting, not an authentication factor.
+- Ask for a preferred agent name during onboarding; allow skip and choose-later.
+- Support Unicode names and validated scripts; apply length, display-safety and prohibited-content validation without forcing a preset list.
+- Use the chosen name consistently in voice greetings, chat, notifications and agent introductions where appropriate.
+- Voice recognition should resolve the chosen name as a wake/address phrase only within the user's authorised session; it must not authenticate the speaker.
+- Let users rename the agent at any time without losing conversation history, tasks, memory settings or audit records.
+- Store a stable agent identity ID separately from its mutable display name. Preserve rename history only where operationally necessary and under retention policy.
+- Support multiple specialist agents with distinct user-assigned names in a later release; prevent collisions in the same user workspace.
+- Provide controls for agent tone/personality separately from its name. Never imply that a chosen name creates human consciousness, exclusive confidentiality or professional qualifications.
+- Acceptance: selected name appears correctly across supported surfaces and languages; rename propagates; previous identity/history links remain stable; the name is never accepted as proof of identity or authority.
