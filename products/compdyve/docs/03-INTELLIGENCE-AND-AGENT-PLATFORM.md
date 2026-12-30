@@ -1,0 +1,29 @@
+# 03 — Intelligence and Agent Platform
+
+## Universal Intelligence Fabric
+Provider-neutral orchestration across language, vision, audio, speech, retrieval and structured tools. Model routing considers capability, language quality, privacy/data residency, latency, reliability, cost, context limits and fallback. Record model/version, prompt/skill version, retrieval references and tool outcomes for reproducibility where appropriate.
+
+## AgentOS
+Agent lifecycle: register → configure → authorise → plan → execute → observe → validate → report → pause/hand off/complete. Every task carries tenant, actor, purpose, scope, permissions, deadline, budget, risk class, idempotency key and audit correlation ID.
+
+### Authority tiers
+- Read-only: retrieve permitted data.
+- Prepare: draft or stage changes.
+- Low-risk execute: perform explicitly pre-authorised reversible actions within limits.
+- Consequential execute: require transaction-specific confirmation (payments, publication, legal/tax submission, deletion, external communications, permission changes, irreversible actions).
+- Prohibited: actions disallowed by policy or law.
+
+## UASE — Universal Agent Skills Engine
+Registry and versioning; skill manifests; typed input/output schemas; dependency graph; permission declarations; discovery; composition; sandboxed execution; provenance; evaluation suites; signing/approval; rollback; deprecation; user-created skill builder; marketplace and revenue-share controls. Separate the concepts of agent (identity/role), skill (reusable capability), tool (external action/API) and workflow (ordered process).
+
+## CVIE — Computer and Vision Intelligence Engine
+Image/document OCR; layout and table extraction; object and scene understanding; video summarisation; screen/UI interpretation; visual QA; spatial and motion interpretation where supported. Outputs include source reference, timestamp/page/region, confidence, model/version and uncertainty. CVIE may propose facts but must not silently turn uncertain visual observations into financial records, identity claims or operational truth.
+
+## Business Vision Intelligence
+A trader or business owner can voluntarily submit photos of shelves, goods, invoices, workspaces or equipment. CVIE proposes candidate products, categories, stock observations, business activities and workflow maps. Owner or authorised employee confirms/corrects before canonical records change. Image evidence retention and deletion are configurable.
+
+## RISIE — Recursive Intelligence and Software Improvement Engine
+Loop: monitor → detect opportunity/anomaly → formulate hypothesis → propose change → evaluate impact/risk → sandbox experiment → tests/security/privacy review → human approval → staged rollout → monitor → rollback or retain. No self-modifying production code or autonomous policy/permission expansion. Maintain experiment logs, baselines, decision rationale and rollback path.
+
+## Shared intelligence governance
+Every agent action must be attributable to an actor and policy. Agents cannot use one tenant's data to answer another tenant's question. Tool outputs are untrusted inputs. Prompt injection, data exfiltration, hallucination, tool misuse, runaway loops and cost abuse require threat models and tests.
