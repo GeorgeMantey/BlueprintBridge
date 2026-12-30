@@ -71,3 +71,44 @@ Events: subscription.created, subscription.renewed, subscription.past_due, subsc
 
 ## Decisions still required
 Provider selection, final tiers/prices, trial length, quota units, grace periods, refund policy, tax calculation, build-vs-buy and launch jurisdictions.
+
+## Africa-first mobile money and alternative payment support
+Mobile money is a first-class checkout and renewal channel in African country packs. It must not be treated as a card-only fallback. The payment abstraction must distinguish:
+- **One-time wallet payment:** customer receives a wallet prompt and approves each invoice/renewal.
+- **Recurring wallet mandate/direct debit:** customer explicitly authorises a provider-supported mandate; subsequent scheduled debits occur only within that mandate's terms.
+- **Manual renewal:** COMPDYVE issues a renewal invoice/payment link and the customer approves each cycle where recurring wallet debits are unavailable.
+- **Alternative rails:** bank transfer, USSD, bank direct debit, cards and locally supported wallets, according to country and provider availability.
+
+### Ghana initial requirements
+Offer MTN MoMo, Telecel Cash and AirtelTigo Money where the selected provider and merchant account are approved. Offer GHS pricing and local payment prompts. Hubtel's current developer documentation describes recurring mobile-money invoice/debit support for MTN Ghana and Telecel (formerly Vodafone); confirm live commercial eligibility, exact network coverage and current terms with Hubtel before selecting it. Paystack documents Ghana mobile-money acceptance for MTN, Telecel and AirtelTigo, but its current documentation states mobile-money authorisations are not reusable for Paystack-managed recurring subscriptions. Therefore use Paystack mobile money for one-time/manual renewals unless its current commercial/API terms change. Never assume all providers support recurring debits on every wallet network.
+
+### Nigeria initial requirements
+Do not label Nigeria's main digital payment rails as mobile money by default. Provide locally appropriate options such as bank transfer, USSD, cards, bank-account direct debit/mandate and supported wallets/fintech channels. Paystack documents Nigeria Direct Debit as a recurring bank-account mandate and USSD/bank transfer as supported payment channels; provider eligibility and business-country requirements must be checked. Flutterwave's current payment-method matrix lists Nigeria options including card, USSD, bank transfer, bank account and selected wallet methods, subject to currency and provider enablement.
+
+### Other African markets
+Build country-specific adapters rather than assuming one network or API covers Africa. Candidate methods to validate market by market include M-Pesa, Airtel Money, MTN MoMo, Orange Money, Wave, bank transfer, USSD and direct debit. Availability, currency, settlement, recurring mandate support, refunds and merchant eligibility must be verified for each target country.
+
+### Provider-neutral payment capability registry
+For each provider × country × method, store:
+- one-time collection support;
+- recurring mandate support and permitted frequency;
+- customer consent and mandate creation/verification flow;
+- cancellation/revocation and mandate status;
+- partial/failed debit and retry semantics;
+- webhook signature and transaction verification method;
+- refund/reversal support;
+- currency, settlement timing, limits and fees;
+- merchant onboarding, KYC and business-country eligibility;
+- API version, sandbox status, certification and last-verified date.
+
+The checkout must display only methods enabled for the merchant's legal country, currency, product and provider account. A recurring subscription must not silently become an automatic debit if only one-time wallet payment is supported. Where no recurring mandate exists, notify the customer before renewal and request a fresh approval. Provide transparent retry windows and a grace period without deleting customer data.
+
+### Required acceptance tests
+- Customer can select a supported mobile-money provider and sees the correct currency and phone-number format.
+- A one-time payment remains one-time; no reusable mandate is inferred from a successful wallet prompt.
+- Automatic renewal occurs only after explicit, provider-verified mandate consent.
+- Manual renewal is available when recurring wallet debit is unsupported.
+- Revoked/expired mandates stop future debit attempts.
+- Provider webhooks are signature-verified, deduplicated and reconciled against transaction-status APIs.
+- Insufficient funds, timeout, delayed callback, wrong network and duplicate callback states are handled safely.
+- Checkout shows only methods enabled for the merchant's country and provider account.
