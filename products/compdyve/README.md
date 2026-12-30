@@ -31,9 +31,12 @@ Build a user-governed Personal Intelligence Operating System and global business
 9. [Experience, voice and offline design](docs/09-EXPERIENCE-VOICE-LOCALIZATION.md)
 10. [Business model and go-to-market](docs/10-COMMERCIAL-GROWTH-STRATEGY.md)
 11. [Roadmap, quality gates and acceptance](docs/11-DELIVERY-ROADMAP-ACCEPTANCE.md)
-12. [Codex implementation playbook](prompts/CODEX-IMPLEMENTATION-PLAYBOOK.md)
-13. [Decision register and risk log](docs/12-DECISIONS-RISKS-OPEN-QUESTIONS.md)
-14. [System context diagram](diagrams/system-context.mmd)
+12. [Subscription, billing and entitlements](docs/13-SUBSCRIPTION-BILLING-ENTITLEMENTS.md)
+13. [Marketing and growth engine](docs/14-MARKETING-GROWTH-ENGINE.md)
+14. [Revenue operations and unit economics](docs/15-REVENUE-OPERATIONS-AND-UNIT-ECONOMICS.md)
+15. [Codex implementation playbook](prompts/CODEX-IMPLEMENTATION-PLAYBOOK.md)
+16. [Decision register and risk log](docs/12-DECISIONS-RISKS-OPEN-QUESTIONS.md)
+17. [System context diagram](diagrams/system-context.mmd)
 
 ## Scope and status discipline
 This pack captures the designed product direction and defines the work required to validate and build it. It does not assert that services, integrations, legal reviews, pilots, infrastructure, security certifications or deployments already exist. Each capability must be tracked as **Designed**, **Validated**, **In implementation**, **Tested**, **Released** or **Retired**, with evidence attached.
