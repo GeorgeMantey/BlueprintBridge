@@ -12,6 +12,7 @@ The system is a platform, not one monolithic chatbot. It comprises a shared inte
 - **Universal Intelligence Fabric:** model routing, multimodal orchestration, retrieval, planning, tool selection, evaluation, cost/latency policies and fallback.
 - **AgentOS:** agent lifecycle, task planning, delegation, execution, supervision, policy enforcement, audit and human handoff.
 - **Universal Agent Skills Engine (UASE):** skill registry, composition, discovery, sandboxing, versioning, permissions, verification and marketplace.
+- **Learning Intelligence & Skill Acquisition System (LISAS):** authorised multimodal learning-resource analysis, timestamped lesson reconstruction, source-grounded knowledge synthesis, reusable skill generation and governed validation.
 - **Computer/Vision Intelligence Engine (CVIE):** visual understanding, OCR, scene/object recognition, screen/UI interpretation, document/image/video analysis and spatial context.
 - **Workflow and execution layer:** durable workflows, event processing, schedules, background tasks, remote workstation and connected-app actions.
 - **Domain intelligence layer:** personal concierge, business intelligence, smart home, remote work, learning, publishing, commerce and future verticals.
