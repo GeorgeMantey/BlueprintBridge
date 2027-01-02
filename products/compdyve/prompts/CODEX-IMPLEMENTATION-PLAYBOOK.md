@@ -26,3 +26,9 @@ A module is done only when implementation, tests, review, security/privacy check
 
 ## Required Codex report
 Summarise files changed; requirements covered; architecture decisions; tests run and actual results; security/privacy review; migration/rollback; screenshots or evidence; unresolved issues; deployment status; and human decisions required.
+
+
+## LISAS implementation instructions
+Before implementing LISAS, read `docs/16-LEARNING-INTELLIGENCE-AND-SKILL-ACQUISITION.md` and map requirements to existing CVIE, UIF, AgentOS, UASE, storage, workflow and security components. Do not create duplicate registries or bypass existing remote workstation/work-continuity services.
+
+Implement in vertical slices: (1) source/access and media job contracts; (2) timestamped transcript/keyframe extraction; (3) cross-modal lesson timeline and provenance; (4) typed skill manifest and draft package; (5) sandboxed validation and review/promotion workflow; (6) multi-source synthesis. Add fixtures for missing captions, sparse frames, timestamp drift, conflicting evidence, prompt injection, malicious code, rights/access denial, cancellation and resume. Never download or bypass restrictions on third-party media without an approved lawful access path. Do not expose generated skills to production agents until their status, permissions and evaluation policy permit it.
