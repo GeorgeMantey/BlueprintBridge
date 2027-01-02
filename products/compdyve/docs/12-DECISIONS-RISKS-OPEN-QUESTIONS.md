@@ -12,6 +12,9 @@
 - Architecture documents are additive; existing Personal Intelligence Ecosystem v2.0 is preserved.
 - Architecture specification is not proof of implementation or deployment.
 
+- LISAS is a formal COMPDYVE subsystem for authorised multimodal learning-resource analysis and reusable skill acquisition; it integrates with CVIE, UIF, AgentOS, UASE and RISIE without replacing them.
+- LISAS-generated skills require provenance, explicit permissions, validation evidence and governed lifecycle states; generated does not mean validated.
+
 ## Principal risks and mitigations
 - Speech errors in noisy markets → read-back, confidence thresholds, correction, language-specific evaluation.
 - False profit reporting → accounting invariants, missing-data disclosure, ledger validation.
@@ -23,6 +26,10 @@
 - Low adoption/low willingness to pay → co-design, assisted onboarding, pricing experiments and measurable value.
 - Model/provider dependency and cost → provider abstraction, routing, fallbacks and unit economics.
 - Overexpansion → staged roadmap, evidence-based gates and product focus.
+- Video/source rights and platform access → use permitted access methods, user-provided assets or authorised APIs; no bypass of DRM, paywalls or access controls; preserve attribution.
+- Incorrect skill extraction or unsafe instructions → source-to-claim traceability, uncertainty labels, sandbox tests, expert review for high-risk domains and execution permissions.
+- Prompt injection in media or captions → treat all ingested content as untrusted data; policy isolation and adversarial tests.
+- Processing cost and long-running jobs → quotas, deduplication, resumable checkpoints, cancellation and transparent usage metering.
 - Brand conflict → trademark/common-law/company/domain/app/social clearance before launch.
 
 ## Open decisions
@@ -36,6 +43,7 @@
 - Hosting/data residency and cross-border transfer strategy.
 - Pricing and subscription/payment collection model.
 - Which PIOS capabilities are in first public MVP versus later phases.
+- LISAS initial media providers/access methods, canonical skill manifest and export adapters, sampling/retention policy, supported language quality thresholds, domain-specific review requirements, evaluation datasets and pricing for processing/validation.
 
 ## Change control
 Every decision records ID, date, owner, rationale, alternatives, status and affected documents. Superseded decisions remain in history. No product name, legal claim, country rule, integration or launch date becomes a hard-coded assumption without verification.
