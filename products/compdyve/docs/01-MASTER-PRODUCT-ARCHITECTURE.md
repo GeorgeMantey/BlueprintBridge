@@ -50,3 +50,6 @@ Security and privacy by design; accessibility; responsive mobile-first UX; local
 
 ## 8. Architecture decision boundaries
 The initial product is not required to launch every portfolio capability. Shared foundations should be designed for reuse, while delivery is staged around validated customer problems. Product-market fit and evidence determine sequencing.
+
+## Human Expertise Capture & Knowledge Transfer
+HECKTE adds permission-based browser and desktop demonstrations, expert interviews, workflow reconstruction, expertise knowledge graphs and governed organisational knowledge transfer. It integrates with LISAS and UASE; it does not replace ConnectOS, Remote DesktopOS or the Work Continuity Engine. See [17 — HECKTE](17-HUMAN-EXPERTISE-CAPTURE-AND-KNOWLEDGE-TRANSFER.md).
