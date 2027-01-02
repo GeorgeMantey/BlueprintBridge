@@ -47,3 +47,7 @@
 
 ## Change control
 Every decision records ID, date, owner, rationale, alternatives, status and affected documents. Superseded decisions remain in history. No product name, legal claim, country rule, integration or launch date becomes a hard-coded assumption without verification.
+
+- HECKTE is approved as a formal subsystem for permission-based human expertise capture and transfer, integrating with LISAS and UASE.
+- Browser and desktop capture must be opt-in, visibly active, purpose-limited, scoped, redacted and auditable; no covert employee surveillance.
+- Organisational knowledge transfer preserves approved procedures and expertise with attribution and rights; it does not transfer a person's identity, authority or relationships to an AI agent.
