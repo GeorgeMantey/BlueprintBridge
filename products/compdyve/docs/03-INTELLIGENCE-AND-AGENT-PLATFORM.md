@@ -27,3 +27,9 @@ Loop: monitor → detect opportunity/anomaly → formulate hypothesis → propos
 
 ## Shared intelligence governance
 Every agent action must be attributable to an actor and policy. Agents cannot use one tenant's data to answer another tenant's question. Tool outputs are untrusted inputs. Prompt injection, data exfiltration, hallucination, tool misuse, runaway loops and cost abuse require threat models and tests.
+
+
+## LISAS — Learning Intelligence & Skill Acquisition System
+LISAS is the multimodal learning-to-capability subsystem specified in [16 — LISAS](16-LEARNING-INTELLIGENCE-AND-SKILL-ACQUISITION.md). It analyses authorised video, audio, documents and demonstrations; aligns speech, visual evidence and lesson flow on a timestamped timeline; builds a provenance-preserving lesson representation; and generates versioned reusable skill packages for UASE.
+
+LISAS is distinct from generic summarisation. Every source-derived claim must link to source evidence; model inference and recommendations must be labelled separately. Generated skills begin as drafts/review candidates, declare inputs, outputs, prerequisites, dependencies, permissions, risk class and validation tests, and cannot self-grant authority. CVIE supplies visual understanding, UIF supplies multimodal model routing, AgentOS governs jobs and execution, UASE owns skill lifecycle, and RISIE may propose—but never autonomously promote—skill updates. Access to media must respect rights, platform terms and technical controls.
