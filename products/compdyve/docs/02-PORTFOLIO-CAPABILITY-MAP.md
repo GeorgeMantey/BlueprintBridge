@@ -2,6 +2,7 @@
 
 ## Portfolio map
 | Capability | Primary user value | Shared foundations | Delivery posture |
+| HECKTE | Capture, validate, preserve and transfer human expertise through consent-based browser/desktop demonstrations and expert explanations | LISAS, CVIE, AgentOS, UASE, knowledge graph, trust and audit | Expertise preservation subsystem |
 |---|---|---|---|
 | Personal Intelligence OS | Understand goals, coordinate knowledge and complete authorised tasks | Identity, context, AgentOS, intelligence fabric | Platform foundation |
 | Personal Concierge | Plan, research, remind, coordinate and follow through | Memory/context, workflows, connectors | Core experience |
