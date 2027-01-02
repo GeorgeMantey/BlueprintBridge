@@ -42,5 +42,8 @@ Build a user-governed Personal Intelligence Operating System and global business
 ## Scope and status discipline
 This pack captures the designed product direction and defines the work required to validate and build it. It does not assert that services, integrations, legal reviews, pilots, infrastructure, security certifications or deployments already exist. Each capability must be tracked as **Designed**, **Validated**, **In implementation**, **Tested**, **Released** or **Retired**, with evidence attached.
 
+
+19. [Human Expertise Capture & Knowledge Transfer System (HECKTE)](docs/17-HUMAN-EXPERTISE-CAPTURE-AND-KNOWLEDGE-TRANSFER.md)
+
 ## Existing architecture preservation
 The Personal Intelligence Ecosystem v2.0 remains intact at [products/personal-intelligence-ecosystem](../personal-intelligence-ecosystem/README.md). This COMPDYVE pack is additive and establishes a consolidated product-level view; detailed existing modules remain authoritative until explicitly superseded through reviewed change control.
