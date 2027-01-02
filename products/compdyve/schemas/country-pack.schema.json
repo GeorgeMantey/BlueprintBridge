@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://compdyve.com/schemas/country-pack.schema.json",
+  "title": "COMPDYVE Country Intelligence Pack",
+  "type": "object",
+  "required": ["country_code", "version", "status", "effective_from", "locales", "currency", "review"],
+  "properties": {
+    "country_code": {"type": "string", "pattern": "^[A-Z]{2}$"},
+    "version": {"type": "string"},
+    "status": {"enum": ["draft", "review", "approved", "deprecated"]},
+    "effective_from": {"type": "string", "format": "date"},
+    "effective_to": {"type": ["string", "null"], "format": "date"},
+    "locales": {"type": "array", "items": {"type": "object", "required": ["locale", "status"], "properties": {"locale": {"type": "string"}, "status": {"enum": ["validated", "limited", "planned"]}, "speech_variants": {"type": "array", "items": {"type": "string"}}}}},
+    "currency": {"type": "object", "required": ["code", "minor_unit"], "properties": {"code": {"type": "string"}, "minor_unit": {"type": "integer", "minimum": 0}, "rounding_policy": {"type": "string"}}},
+    "business_categories": {"type": "array", "items": {"type": "string"}},
+    "units": {"type": "array", "items": {"type": "object", "required": ["code", "label"], "properties": {"code": {"type": "string"}, "label": {"type": "string"}, "conversion_to_base": {"type": ["number", "null"]}, "owner_verified": {"type": "boolean"}}}},
+    "payments": {"type": "array", "items": {"type": "object", "properties": {"provider": {"type": "string"}, "method": {"type": "string"}, "availability_status": {"enum": ["planned", "under_review", "integrated", "unavailable"]}}}},
+    "regulatory_references": {"type": "array", "items": {"type": "object", "required": ["topic", "jurisdiction", "source_url", "verified_on", "review_status"], "properties": {"topic": {"type": "string"}, "jurisdiction": {"type": "string"}, "source_url": {"type": "string", "format": "uri"}, "effective_from": {"type": ["string", "null"], "format": "date"}, "verified_on": {"type": "string", "format": "date"}, "review_status": {"enum": ["unverified", "reviewed", "approved", "expired"]}}}},
+    "data_residency_notes": {"type": "string"},
+    "feature_flags": {"type": "object", "additionalProperties": {"type": "boolean"}},
+    "review": {"type": "object", "required": ["owner", "reviewed_on"], "properties": {"owner": {"type": "string"}, "reviewed_on": {"type": "string", "format": "date"}, "legal_review": {"enum": ["not_started", "in_progress", "complete", "not_applicable"]}}}
+  },
+  "additionalProperties": false
+}

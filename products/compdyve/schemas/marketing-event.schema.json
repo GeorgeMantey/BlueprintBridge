@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.compdyve.com/marketing-event.schema.json",
+  "title": "COMPDYVE Marketing and Growth Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "event_id", "event_name", "occurred_at", "market", "source"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "event_id": {"type": "string", "minLength": 1},
+    "event_name": {"type": "string", "enum": ["marketing.impression", "marketing.landing_view", "marketing.lead_submitted", "marketing.consent_granted", "marketing.consent_withdrawn", "marketing.demo_booked", "marketing.demo_attended", "growth.signup_started", "growth.signup_completed", "growth.onboarding_completed", "growth.first_value_achieved", "growth.subscription_started", "growth.referral_created", "growth.referral_converted", "growth.churned", "growth.reactivated"]},
+    "occurred_at": {"type": "string", "format": "date-time"},
+    "market": {"type": "string", "minLength": 2},
+    "source": {"type": "string", "minLength": 1},
+    "campaign_id": {"type": ["string", "null"]},
+    "experiment_id": {"type": ["string", "null"]},
+    "subject_pseudonymous_id": {"type": ["string", "null"]},
+    "consent_state": {"type": ["string", "null"], "enum": ["granted", "withdrawn", "not_required_or_not_collected", null]},
+    "properties": {"type": "object"}
+  }
+}
