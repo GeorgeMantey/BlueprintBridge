@@ -15,6 +15,7 @@
 | Opportunityverse | Build digital presence and grow customer reach | Website builder, catalogue, commerce, marketing | Connected product |
 | Business Digital Twin | Maintain a validated operational model of a business | Canonical business data, CVIE, event history | MARKET intelligence layer |
 | UCTAME marketplace | Find and distribute trusted agents, templates and workflows | UASE, trust, payments, reviews | Ecosystem layer |
+| LISAS | Turn authorised learning resources into source-grounded, validated reusable skills | CVIE, UIF, AgentOS, UASE, knowledge, evaluation | Learning/capability subsystem |
 
 ## Capability inventory
 - Identity, organisations, roles, consent, authentication and delegated authority.
